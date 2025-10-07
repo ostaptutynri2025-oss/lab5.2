@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\Dell\\source\\repos\\lab5.2\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E442BAE5-2263-5068-D6C2-885FA37C024F}|UnitTestLab5.2\\UnitTestLab5.2.vcxproj|C:\\Users\\Dell\\source\\repos\\lab5.2\\UnitTestLab5.2\\UnitTestLab5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E442BAE5-2263-5068-D6C2-885FA37C024F}|UnitTestLab5.2\\UnitTestLab5.2.vcxproj|solutionrelative:UnitTestLab5.2\\UnitTestLab5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{421F3E37-101B-4C95-8321-A674052FB5A3}|lab5.2\\lab5.2.vcxproj|C:\\Users\\Dell\\source\\repos\\lab5.2\\lab5.2\\lab5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{421F3E37-101B-4C95-8321-A674052FB5A3}|lab5.2\\lab5.2.vcxproj|solutionrelative:lab5.2\\lab5.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
@@ -23,11 +27,24 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "UnitTestLab5.2.cpp",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\lab5.2\\UnitTestLab5.2\\UnitTestLab5.2.cpp",
+              "RelativeDocumentMoniker": "UnitTestLab5.2\\UnitTestLab5.2.cpp",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\lab5.2\\UnitTestLab5.2\\UnitTestLab5.2.cpp",
+              "RelativeToolTip": "UnitTestLab5.2\\UnitTestLab5.2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-07T19:08:07.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "lab5.2.cpp",
               "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\lab5.2\\lab5.2\\lab5.2.cpp",
               "RelativeDocumentMoniker": "lab5.2\\lab5.2.cpp",
-              "ToolTip": "C:\\Users\\Dell\\source\\repos\\lab5.2\\lab5.2\\lab5.2.cpp*",
-              "RelativeToolTip": "lab5.2\\lab5.2.cpp*",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\lab5.2\\lab5.2\\lab5.2.cpp",
+              "RelativeToolTip": "lab5.2\\lab5.2.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-10-03T16:54:05.127Z",
